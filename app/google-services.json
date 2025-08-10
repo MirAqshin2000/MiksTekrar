@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24221895054",
+    "project_id": "praktika1-4f8d2",
+    "storage_bucket": "praktika1-4f8d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24221895054:android:787ea22c615b5a51903cdf",
+        "android_client_info": {
+          "package_name": "com.example.tekrarmovzular"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS7N_MKwehjM1FBnVlvBdvtrrUltzi3aY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
